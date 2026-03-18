@@ -1,0 +1,148 @@
+/* RESET BÁSICO */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body{
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+/* HEADER */
+header{
+    background:#1e3c72;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    font-size:2.5rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.1rem;
+}
+
+/* NAVBAR */
+nav{
+    background:#16335f;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+}
+
+/* PERFIL */
+.profile{
+    display:flex;
+    gap:30px;
+    align-items:center;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    margin-bottom:40px;
+}
+
+.profile img{
+    border-radius:10px;
+}
+
+/* TITULOS DE SECCION */
+.section-title{
+    text-align:center;
+    margin-bottom:25px;
+    color:#1e3c72;
+    font-size:2rem;
+}
+
+/* HABILIDADES */
+.skills{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    margin-bottom:40px;
+}
+
+.skills ul{
+    padding-left:20px;
+}
+
+.skills li{
+    margin-bottom:8px;
+}
+
+/* LIBROS */
+.book-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.book-card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.book-card:hover{
+    transform:translateY(-5px);
+}
+
+.book-card img{
+    width:100%;
+}
+
+.book-info{
+    padding:15px;
+}
+
+.book-info h3{
+    margin-bottom:10px;
+    color:#1e3c72;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1e3c72;
+    color:white;
+    margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .profile{
+        flex-direction:column;
+        text-align:center;
+    }
+
+}
